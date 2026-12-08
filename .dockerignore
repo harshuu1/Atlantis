@@ -1,0 +1,16 @@
+.git
+.vs
+**/bin
+**/obj
+**/Logs
+**/Uploads
+**/Event
+**/node_modules
+**/dist
+Presentation/ClientAdmin.ReactUI
+**/*.user
+**/*.suo
+**/*.dbmdl
+**/*.jfm
+debug_*.txt
+temp_check.js

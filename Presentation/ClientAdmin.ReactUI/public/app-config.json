@@ -1,0 +1,9 @@
+{
+  "apiBaseUrl": "https://localhost:7292",
+  "projectName": "AegisAtlantis",
+  "projectLogo": "images (5) (1).png",
+  "alignmentType": 1,
+  "twoFactorType": 2,
+  "isMultilingual": false,
+  "databaseName": "AEGISATLANTIS_AEGISA"
+}

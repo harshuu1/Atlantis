@@ -1,0 +1,37 @@
+﻿# Visual Studio / .NET build artifacts
+.vs/
+*.user
+*.suo
+*.dbmdl
+*.jfm
+**/[Bb]in/
+**/[Oo]bj/
+**/[Dd]ebug/
+**/[Rr]elease/
+TestResults/
+
+# Logs & runtime storage
+Logs/
+**/Logs/
+Uploads/
+**/Uploads/
+Event/
+**/Event/
+wwwroot/Reports/
+
+# Legacy unreferenced WebForms/Desktop binary drop (keeps Git repo slim for GitHub push)
+ClientTools/ImporterIntegrationFrameworkApp/NEW_DLL/
+
+# Secrets & local environment overrides
+Presentation/ClientAdmin.Api/appsettings.Development.json
+Presentation/ClientAdmin.ReactUI/.env
+Presentation/ClientAdmin.ReactUI/.env.local
+
+# React / Node
+**/node_modules/
+Presentation/ClientAdmin.ReactUI/dist/
+
+# Local scratch/debug files
+debug_*.txt
+temp_check.js
+query
